@@ -3,7 +3,7 @@ import{createRoot}from"react-dom/client";
 import{ArrowUpRight,ArrowRight,Sun,Moon,Menu,X,Github,Linkedin,Mail,MapPin,Code2,Terminal,Cloud,Trophy,GraduationCap,BookOpen,Briefcase,LayoutGrid,List,Send,Printer,Sparkles,ExternalLink}from"lucide-react";
 import "./style.css";
 const email="suparnadas2114@gmail.com";
-const sections=["home","experience","projects","skills","achievements","certifications","research","contact","education"];
+const sections=["home","education","experience","projects","skills","achievements","certifications","research","contact"];
 const experience=[
 {title:"Junior Developer Intern",meta:"YuvaIntern · Jun – Jul 2026 · Remote",desc:"Built Playwright end-to-end testing automation, developed a payroll management system and automated WhatsApp salary-slip messaging integrated with Spine Payroll. Engineered REST APIs, secure payroll business logic and optimized relational database queries.",tags:["Playwright","Python","REST APIs","SQL","Workflow Automation"]},
 {title:"Software Development Engineer Intern",meta:"The Sunrise State · May – Jul 2025 · Remote",desc:"Built UI modules and REST integrations with Sanity Studio, improved application stability by refactoring legacy code, implemented automated code quality checks and collaborated in a five-member agile development team.",tags:["Next.js","React","REST APIs","Sanity Studio","Agile"]}];
